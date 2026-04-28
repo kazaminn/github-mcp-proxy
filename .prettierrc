@@ -1,0 +1,17 @@
+{
+	"printWidth": 140,
+	"singleQuote": true,
+	"semi": true,
+	"useTabs": true,
+  	"tabWidth": 2,
+  	"endOfLine": "lf",
+  	"trailingComma": "all",
+	  "overrides": [
+    {
+      "files": ["*.json", "*.json5", "*.jsonc"],
+      "options": {
+        "trailingComma": "none"
+      }
+    }
+  ]
+}

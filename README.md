@@ -88,8 +88,6 @@ See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for how it works, [`docs/CONF
 
 **Any MCP host** — point it at the same `/sse` endpoint. OAuth flow runs on first connect.
 
-To teach the agent how to use the tools correctly, include [`SKILL.md`](SKILL.md) in its system prompt / project instructions / skill directory.
-
 ## Tools
 
 Prefixed with `ghmcp_`. Each declares a minimum permission level; the server denies calls below that.
@@ -119,4 +117,4 @@ Uses the `gh` CLI to confirm that every repo in `ghmcp.config.ts` exists and tha
 
 Originally forked from [`cloudflare/ai/demos/remote-mcp-github-oauth`](https://github.com/cloudflare/ai/tree/main/demos/remote-mcp-github-oauth). MIT-licensed.
 
-This tool is under MIT-licensed. — see [LICENSE](LICENSE).
+This tool is MIT-licensed. — see [LICENSE](LICENSE).

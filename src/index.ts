@@ -164,11 +164,11 @@ export class MyMCP extends McpAgent<Env, Record<string, never>, Props> {
 				try {
 					const { data } = await octokit.rest.repos.getContent({ owner, repo, path, ref });
 					if (Array.isArray(data)) {
-						return ok(data.map((i) => ({ name: i.name, type: i.type, path: i.path })));
+						return ok(data.map((i) => ({ name: i.name, type: i.type, path: i.path, sha: i.sha })));
 					}
 					if (data.type === 'file' && 'content' in data) {
 						const content = Buffer.from(data.content, 'base64').toString('utf-8');
-						return ok({ path: data.path, size: data.size, content });
+						return ok({ path: data.path, size: data.size, sha: data.sha,content });
 					}
 					return ok(data);
 				} catch (e) {
